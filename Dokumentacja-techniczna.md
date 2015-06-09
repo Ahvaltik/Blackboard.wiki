@@ -16,4 +16,5 @@ Celem projektu jest stworzenie aplikacji typu web service, zapewniającej wspó�
 * AJAX
 * Apache Tomcat
 * XML
+
 # Opis implementacji
