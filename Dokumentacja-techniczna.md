@@ -21,5 +21,11 @@ Użytkownik
 * XML
 
 # Architektura systemu
-Architektura systemu, tak jak architektura każdego web service składa się z 
+
+Architektura systemu, tak jak architektura każdego web service składa się z warstwy klienta i serwera. Serwer swoją implementacją dostarcza kod klienta oraz odpowiada na jego zapytania. Serwer jest w stanie serializować swoje dane.
+
+W systemie występują dwa rodzaje przesyłanych struktur danych:
+* Wiadomość czatu
+* Kształt należący do rysunku
+
 # Opis implementacji
