@@ -43,10 +43,11 @@ Kod klienta stworzony z użyciem Html oraz JavaScript stanowi UI aplikacji. Tylk
 
 ## Komunikacja
 Komunikacja serwera z klientem przebiega w następujący sposób:
-1. Serwer wysyła html strony logowania do klienta
-2. Klient (strona logowania) wysyła nazwę użytkownika, a serwer odbiera i zapamiętuje ją do dalszej współpracy
-3. Serwer wysyła html strony z tablicą
-4. Klient jest w stanie wysyłać zapytania http do serwera:
+
+1. Serwer wysyła html strony logowania do klienta  
+2. Klient (strona logowania) wysyła nazwę użytkownika, a serwer odbiera i zapamiętuje ją do dalszej współpracy  
+3. Serwer wysyła html strony z tablicą  
+4. Klient jest w stanie wysyłać zapytania http do serwera:  
 
 Komunikacja realizowana jest za pomocą AJAX. Wykorzystywany jest do tego obiekt javascript XMLHttpRequest.
 Klient posiada 4 rodzaje zapytań:
