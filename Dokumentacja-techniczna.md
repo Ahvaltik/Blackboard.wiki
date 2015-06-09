@@ -42,20 +42,12 @@ Klient posiada 4 rodzaje zapytań:
 
 Te zapytania realizowane są w postaci kodu XML postaci np.  
 
-`    <request>
-
-        <shape>
-
-            <type>elipse</type>
-
-            <x1>0</x1>
-
-            <y1>0</y1>
-
-            <x2>100</x2>
-
-            <y2>100</y2>
-
-        </shape>
-
+`    <request>  
+        <shape>  
+            <type>elipse</type>  
+            <x1>0</x1>  
+            <y1>0</y1>  
+            <x2>100</x2>  
+            <y2>100</y2>  
+        </shape>  
     </request>  `
