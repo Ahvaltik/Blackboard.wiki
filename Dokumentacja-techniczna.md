@@ -1,6 +1,6 @@
 # Wizja
 ## Słownik
-tablica - obszar wirtualny stanowiący cel projektu, zawierający elementy które można zobrazować na dwu wymiarowej powierzchni
+Tablica - obszar wirtualny stanowiący cel projektu, zawierający elementy które można zobrazować na dwu wymiarowej powierzchni
 ## Opis projektu
 Celem projektu jest stworzenie aplikacji typu web service, zapewniającej współdzielenie informacji pod postacią rysunku przez wielu użytkowników. Serwis posiada także funkcję czatu, a co za tym idzie jest możliwość identyfikacji użytkownika.
 ## Wymagania
