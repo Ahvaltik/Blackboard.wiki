@@ -48,14 +48,12 @@ Komunikacja serwera z klientem przebiega w następujący sposób:
 2. Klient (strona logowania) wysyła nazwę użytkownika, a serwer odbiera i zapamiętuje ją do dalszej współpracy  
 3. Serwer wysyła html strony z tablicą  
 4. Klient jest w stanie wysyłać zapytania http do serwera:  
-
 Komunikacja realizowana jest za pomocą AJAX. Wykorzystywany jest do tego obiekt javascript XMLHttpRequest.
 Klient posiada 4 rodzaje zapytań:
-* pobranie danych rysunku
-* przesłanie danych rysunku oraz ich pobranie
-* pobranie wiadomości czatu
-* przesłąnie wiadomości do czatu oraz ich pobranie
-
+  * pobranie danych rysunku
+  * przesłanie danych rysunku oraz ich pobranie
+  * pobranie wiadomości czatu
+  * przesłąnie wiadomości do czatu oraz ich pobranie  
 Podczas każdego z zapytań wysyłane są dane w postaci kodu XML zawierającego zmiany stanu tablicy zawierającej wybrane struktury, w tym wypadku będącym listą dodanych elementów, po stronie odpowiednio serwera i klienta.
 
 5. Klient kończy pracę i wysyła informację o zakończeniu pracy.
