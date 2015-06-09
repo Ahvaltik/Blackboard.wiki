@@ -6,7 +6,8 @@ Celem projektu jest stworzenie aplikacji typu web service, zapewniającej wspó�
 * System przechowywać informację o rysunkach
 * System pozwala na dodawanie nowych elementów rysunku
 * System zapewnia komunikację pomiędzy użytkownikami
-* Możliwe jest stworzenie trzech różnych elementów rysunku linii, elipsy oraz prostokąta.
+* Możliwe jest stworzenie trzech różnych elementów rysunku linii, elipsy oraz prostokąta
+
 ## Wymagania niefunkcjonalne
 ### Użyte technologie i języki programowania
 * Java 8
