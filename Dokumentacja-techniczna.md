@@ -40,7 +40,8 @@ Klient posiada 4 rodzaje zapytań:
 * pobranie wiadomości czatu
 * przesłąnie wiadomości do czatu oraz ich pobranie
 
-Te zapytania realizowane są w postaci kodu XML postaci np.
+Te zapytania realizowane są w postaci kodu XML postaci np.  
+
 `    <request>  `
         `<shape>  `
             `<type>elipse</type>  `
