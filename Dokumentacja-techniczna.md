@@ -1,13 +1,18 @@
-# Dokumentacja techniczna
-## Opis projektu
-Celem projektu jest stworzenie aplikacji typu web service, zapewniającej współdzielenie informacji pod postacią rysunku przez wielu użytkowników
-## Wymagania
-### Wymagania funkcjonalne
-* 
-### Wymagania niefunkcjonalne
-Użyte technologie
+# Opis projektu
+Celem projektu jest stworzenie aplikacji typu web service, zapewniającej współdzielenie informacji pod postacią rysunku przez wielu użytkowników.
+# Wymagania
+## Wymagania funkcjonalne
+* System powinien zapewniać współdzielenie informacji dotyczącej rysunków pomiędzy użytkownikami
+* System przechowywać informację o rysunkach
+* System pozwala na dodawanie nowych elementów rysunku
+* System zapewnia komunikację pomiędzy użytkownikami
+* Możliwe jest stworzenie trzech różnych elementów rysunku linii, elipsy oraz prostokąta.
+## Wymagania niefunkcjonalne
+### Użyte technologie i języki programowania
 * Java 8
 * Html 5
 * JavaScript
 * AJAX
 * Apache Tomcat
+* XML
+# Opis implementacji
