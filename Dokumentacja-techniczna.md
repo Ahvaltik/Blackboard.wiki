@@ -34,6 +34,7 @@ Serwer został stworzony w języku Java, dziedziczy on po klasie HttpServlet i d
 Kod klienta stworzony z użyciem Html oraz JavaScript stanowi UI aplikacji. Tylko klient rozpoczyna komunikację i to na jej podstawie wykonywane są operacje na serwerze.
 
 ## Komunikacja
+Komunikacja realizowana jest za pomocą AJAX.
 Klient posiada 4 rodzaje zapytań:
 * pobranie danych rysunku
 * przesłanie danych rysunku oraz ich pobranie
@@ -42,12 +43,12 @@ Klient posiada 4 rodzaje zapytań:
 
 Te zapytania realizowane są w postaci kodu XML postaci np.  
 
-`    <request>  
-        <shape>  
-            <type>elipse</type>  
-            <x1>0</x1>  
-            <y1>0</y1>  
-            <x2>100</x2>  
-            <y2>100</y2>  
-        </shape>  
-    </request>  `
+`    <request>`  
+`        <shape>  
+`            <type>elipse</type>`  
+`            <x1>0</x1>`  
+`            <y1>0</y1>`  
+`            <x2>100</x2>`  
+`            <y2>100</y2>`  
+`        </shape>`  
+`    </request>`  
